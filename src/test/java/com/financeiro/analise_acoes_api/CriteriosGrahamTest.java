@@ -19,5 +19,5 @@ public class CriteriosGrahamTest {
     void plNegativoNaoAtende(){
         assertFalse(CriteriosGraham.atendePl(-5));
     }
-    
+
 }
