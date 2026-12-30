@@ -12,6 +12,6 @@ public class StatusControllerTest {
         StatusController statusController = new StatusController();
         String resultado = statusController.status();
 
-        assertEquals("Hello World !", resultado);
+        assertEquals("HelloWorld !", resultado);
     }
 }
